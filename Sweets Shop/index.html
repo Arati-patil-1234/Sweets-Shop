@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>HomePage</title>
+<style>
+
+</style>
+<style>
+header{
+width:100%;
+height:50px;
+float:left;
+box-sizing:border-box;
+padding:6px;
+}
+
+body{
+padding:0;
+margin:0;
+}
+
+#brand{
+padding:0;
+margin:0;
+font-family:sans-serif;
+float:left;
+margin-left:24px;
+}
+
+#tag_line{
+float:right;
+padding:0;
+margin:0;
+margin-top:10px;
+font-family:century githic;
+margin-right:24px;
+}
+
+nav{
+width:100%;
+height:106px;
+background-color:blue;
+float:left;
+box-sizing:border-box;
+padding:30px;
+}
+
+#search{
+width:400px;
+height:40px;
+float:left;
+box-sizing:border-box;
+border-none;
+font-size:16px;
+padding:10px;
+}
+
+#search-btn{
+width:100px;
+height:40px;
+float:left;
+box-sizing:border-box;
+border-none;
+margin-left:3px;
+font-size:16px;
+}
+
+#menu_table{
+width:600px;
+height:40px;
+float:right;
+box-sizing:border-box;
+}
+
+#menu_item{
+background-color:white;
+width:20%;
+text-align:center;
+}
+
+a{
+text-decoration:none;
+color:black;
+float-family:sans-sarif;
+}
+
+section{
+width:100%;
+height:1800px;
+float-left;
+box-sizing:border-box;
+border-width:1px;
+border-style:solid;
+border-color:blue;
+padding:30px;
+}
+
+#venue{
+padding-top:10px;
+float:left;
+}
+
+#phone{
+float:right;
+padding-top:10px;
+}
+
+#popular_sweet_box{
+width:720px;
+height:550px;
+float:left;
+box-sizing:border-box;
+background-color:black;
+margin-top:65px;
+padding-left:25px;
+padding-right:5px;
+padding-bottom:5px;
+}
+
+#popular_sweet_title{
+color:white;
+text-align:center;
+font-size:30px;
+font-family:sans-sarif;
+}
+
+#ps_img{
+width:300px;
+height:200px;
+margin:15px;
+border-width:5px;
+border-style:solid;
+border-color:white;
+box-sizing:border-box;
+}
+
+#rate_list_box{
+width:350px;
+height:550px;
+float:right;
+box-sizing:bolder-box;
+margin-top:30px;
+}
+
+#rate_header{
+height:50px;
+background-color:black;
+color:white;
+text-align:center;
+}
+
+#rate_header{
+height:50px;
+background-color:black;
+color:white;
+text-align:center;
+font-family:century gothic;
+font-size:25px;
+}
+
+#rate_content{
+background-color:blue;
+}
+
+#s_name{
+color:white;
+font-family:century gothic;
+font-size:22px;
+padding:10px;
+border-bottom-width:2px;
+border-bottom-style:solid;
+border-bottom-color:white;
+}
+
+#s_price{
+color:white;
+font-family:century gothic;
+font-size:22px;
+padding:10px;
+border-bottom-width:2px;
+border-bottom-style:solid;
+border-bottom-color:white;
+}
+
+#rate{
+list-style:none;
+}
+
+fieldset{
+width:700px;
+height:400px;
+float:left;
+}
+
+fieldset{
+width:690px;
+height:500px;
+float:left;
+margin-top:20px;
+border-width:1px;
+border-style:solid;
+border-color:#ccc;
+padding:10px;
+}
+
+legend{
+float-family:century gothic;
+font-size:30px;
+font-weight:bold;
+}
+
+#order_online{
+font-size:17px;
+float-family:sans-sarif;
+}
+
+#order_input{
+width:100%;
+height:35px;
+box-sizing:bolder-box;
+border-width:1px;
+border-style:solid;
+border-color:#ccc;
+margin-top:5px;
+}
+
+textarea{
+width:100%;
+height:48spx;
+box-sizing:bolder-box;
+border-width:1px;
+border-style:solid;
+border-color:#ccc;
+}
+
+#submit_btn{
+padding:10px;
+font-size:15px;
+float:right;
+border-width:1px;
+border-style:solid;
+border-color:#ccc;
+background-color:white;
+}
+
+#abt_us{
+width:450px;
+height:500px;
+float:right;
+border-width:1px;
+border-style:solid;
+border-color:#ccc;
+margin-top:35px;
+padding:20px;
+box-sizing:border-box;
+}
+
+#abt-title{
+text-align:center;
+float-family:century gothic;
+font-size:30px;
+}
+
+#abt_text{
+text-align:justify;
+font-family:sans-sarif;
+line-height:23px;
+}
+
+#m_sweets{
+float:left;
+width:100%;
+box-sizing:border-box;
+}
+
+#more_sweets{
+text-align:center;
+font-family:century gothic;
+font-size:30px;
+}
+
+#sweets{
+width:215px;
+height:250px;
+border-style:solid;
+border-width:1px;
+border-color:#ccc;
+float:left;
+margin-right:31px;
+}
+
+#sweets_end{
+width:215px;
+height:250px;
+border-style:solid;
+border-width:1px;
+border-color:#ccc;
+float:left;
+}
+
+#sweet_pic{
+width:215px;
+height:250px;
+}
+
+#buy_btn{
+padding:10px;
+border-width:1px;
+border-style:solid;
+border-color:#ccc;
+width:100px;
+background-color:white;
+}
+
+footer{
+width:100%;
+height:250px;
+box-sizing:bolder-box;
+float:left;
+background-color:black;
+}
+
+#contact_us{
+width:400px;
+height:250px;
+box-sizing:bolder-box;
+float:left;
+
+padding:10px; 
+padding-left:30px;
+}
+
+#social_link{
+width:300px;
+height:250px;
+box-sizing:bolder-box;
+float:right;
+
+
+}
+
+#contact_title{
+color:white;
+font-family:sans-sarif
+}
+
+#contact_details{
+color:white;
+font-family:sans-sarif;
+font-size:20px;
+font-style:normal;
+margin-bottom:10px;
+}
+
+#social_logo{
+width:55px;
+}
+
+#developer{
+float:left;
+color:white;
+font-family:century gothic;
+margin-top:200px;
+margin-left:300px;
+}
+
+
+</style>
+</head>
+<body>
+
+<header>
+<h1 id="brand">Sweetshop.com</h1>
+<p id="tag_line">The world's largest sweet shop</p>
+</header>
+
+<nav> 
+<form>
+<input id="search" type="search" name="rearch" placeholder="search your sweet here">
+<input id="search-btn" type="submit" value="Search">
+</form>
+
+<table id="menu_table">
+<tr>
+<td id="menu_item"><a herf="index.html">Home</a></td>
+<td id="menu_item"><a herf="sweets.html">Sweeets</a></td>
+<td id="menu_item"><a herf="#">Bakeries</a></td>
+<td id="menu_item"><a herf="#abt_us">About us</a></td>
+<td id="menu_item"><a herf="#contact_us">contact us</a></td>
+</tr>
+</table>
+</nav>
+
+<section>
+<address id="venue">
+venue: Belgaum, Karanatka, 590001
+</address>
+
+<address id="phone">
+order Online : +91 84526 45165 +91 90596 55200
+</address>
+
+<div id="popular_sweet_box">
+<h1 id="popular_sweet_title">Our Popular Sweets</h1>
+<img src="swt1.jfif" alt="swt1"  id="ps_img"/>
+<img src="swt2.jfif" alt="swt2"  id="ps_img"/>
+<img src="swt3.jfif" alt="swt3"  id="ps_img"/>
+<img src="swt4.jfif" alt="swt4"  id="ps_img"/>
+</div>
+
+<table id="rate_list_box">
+
+<tr>
+<td id="rate_header">Sweets Name</td>
+<td id="rate_header">Prince</td>
+</tr>
+
+<tr>
+<td id="rate_content">
+<ol>
+
+<li id="s_name">Rasgulla</li>
+<li id="s_name">Kaju Katli</li>
+<li id="s_name">Barfi</li>
+<li id="s_name">Gulab Jamun</li>
+<li id="s_name">Modak</li>
+<li id="s_name">Rasmalai</li>
+<li id="s_name">Balushahi</li>
+<li id="s_name">Shrikhand</li>
+<li id="s_name">Rabri</li>
+</ol>
+</td>
+
+<td id="rate_content">
+<ol id="rate">
+<li id="s_price">200/kg</li>
+<li id="s_price">500/kg</li>
+<li id="s_price">150/kg</li>
+<li id="s_price">900/kg</li>
+<li id="s_price">500/kg</li>
+<li id="s_price">650/kg</li>
+<li id="s_price">450/kg</li>
+<li id="s_price">620/kg</li>
+<li id="s_price">350/kg</li>
+</ol>
+</td>
+</tr>
+
+</table>
+
+<fieldset id="frm_box">
+<legend>Order Online</legend>
+
+<form id="order_online">
+Buyer Name<br>
+<input type="text" name="name" id="order_input"><br><br>
+Mobile No<br>
+<input type="number" name="number" id="order_input"><br><br>
+
+Choose Sweets<br>
+<select name="choose_sweets" id="order_input">
+<option value="Rasgulla">Rasgulla</option>
+<option value="Rasgulla">Rasgulla</option>
+<option value="Rasgulla">Rasgulla</option>
+<option value="Rasgulla">Rasgulla</option>
+<option value="Rasgulla">Rasgulla</option>
+<option value="Rasgulla">Rasgulla</option>
+</select><br><br>
+
+Quantity<br>
+<input type="text" name="Quantity" id="order_input"><br><br>
+
+Address<br>
+<textarea name="address" ></textarea>
+<br><br>
+<input type="submit" value="Order Now!" id="submit_btn">
+</form>
+
+</fieldset>
+
+<div id="abt_us">
+<h1 align="center" id="abt-title">About Us</h1>
+<hr>
+<p id="abt_text">
+Normally a person wants to reserve his ticket and he has to contact at nearest Overseas Travels branch. 
+The Airline Reservation System provides an interface to schedule flights and reservations for an airline 
+through internet. Its responsibility is to keep track of system users, customers, Airbus information,
+ flight information and cancellation.
+Airline Reservation System is one the modifications that were carried out in the Passenger Service
+ System so that the working and availability of Service area can be broadened. On one hand, it helps
+ the customers and on the other, it also makes the life of the airline service companies easier by
+ keeping all the records of the passengers and if there is any change in the fight due to some reason, 
+ the passengers are promptly informed. This system is also used by companies to keep track of user 
+ preferences of regular travelers so that they can provide better service and give offers to customers.
+</p>
+</div>
+
+<div id="m_sweets">
+<h1 id="more_sweets">More Sweets</h1>
+</div>
+
+<div id="sweets">
+<img src="swt5.jfif" id="sweet_pic">
+<center>
+<a href="#frm_box"><button id="buy_btn">Buy Now!</button></a>
+</center>
+</div>
+
+<div id="sweets">
+<img src="swt6.jfif" id="sweet_pic">
+<center>
+<a href="#frm_box"><button id="buy_btn">Buy Now!</button></a>
+</center>
+</div>
+
+<div id="sweets">
+<img src="swt7.jfif" id="sweet_pic">
+<center>
+<a href="#frm_box"><button id="buy_btn">Buy Now!</button></a>
+</center>
+</div>
+
+<div id="sweets">
+<img src="swt8.jfif" id="sweet_pic">
+<center>
+<a href="#frm_box"><button id="buy_btn">Buy Now!</button></a>
+</center>
+</div>
+
+<div id="sweets">
+<img src="swt9.jfif" id="sweet_pic">
+<center>
+<a href="#frm_box"><button id="buy_btn">Buy Now!</button></a>
+</center>
+</div>
+
+<div id="sweets_end">
+<img src="swt10.jfif" id="sweet_pic">
+<center>
+<a href="#frm_box"><button id="buy_btn">Buy Now!</button></a>
+</center>
+</div>
+</section>
+
+<footer>
+<div id="contact_us">
+<h1 id="contact_title">Contact us</h1>
+<address id="contact_details">Website : sweetshop.com</address>
+<address id="contact_details">Phone No: +91 97821 23956</address>
+<address id="contact_details">Email Id: sweetshop123@gmail.com</address>
+<address id="contact_details">Address : Belgaum, Karanatka, 590001</address>
+</div>
+<div id="developer">Developed By :Coder_arati!
+</div>
+
+<div id="social_link">
+<h1 id="contact_title">follow us</h1>
+
+<img src="whatsapp1.png" id="social_logo" width="40px" height="55px">
+<img src="insta.png" id="social_logo">
+<img src="facebook.png" id="social_logo" width="40px" height="45px">
+<img src="youtube.png" id="social_logo">
+<img src="twitter2.png" id="social_logo">
+</div>
+</footer>
+
+</body>
+</html>
